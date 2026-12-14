@@ -1,12 +1,16 @@
 # Ignore everything
 *
 
-# Allow directories to be traversed
+# Allow directories
 !*/
 
-# Track all C source files
+# Track C and C++ source/header files
 !**/*.c
 !**/*.h
+!**/*.cpp
+!**/*.cc
+!**/*.hpp
+
 # Track this file
 !.gitignore
 
