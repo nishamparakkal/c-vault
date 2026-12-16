@@ -1,12 +1,12 @@
 #include<stdio.h>
 int main()
 {
-int a,num,i,factorial;
+int a,n,i,factorial;
 
-printf("enter the number:\n");
-scanf("%d",&num);
+printf("enter the nber:\n");
+scanf("%d",&n);
 factorial=1;
-for(i=1;i<=num;i++)
+for(i=1;i<=n;i++)
 {
 
 
