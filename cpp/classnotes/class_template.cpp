@@ -42,4 +42,5 @@ int main()
     Array<string>obj2;
     obj2.reverse();
     obj2.get();
+    return 0;
 }
